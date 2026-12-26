@@ -1,0 +1,13 @@
+Installed: /tmp/tmp.0gggkW9tSw/profile with spaces/mods/defilade_ja_mac
+PASS: safe ZIP member import + exact bytes
+PASS: collision rejected
+Removed from mods. Backup: /tmp/tmp.0gggkW9tSw/profile with spaces/ja-mac-removed.9s2YZISf
+PASS: removal moves only owned folder
+Already removed.
+PASS: repeated removal
+PASS: hash mismatch rejected
+PASS: unowned folder preserved
+Installed: /tmp/tmp.0gggkW9tSw/profile with spaces/mods/defilade_ja_mac
+PASS: direct JSON import
+Removed from mods. Backup: /tmp/tmp.0gggkW9tSw/profile with spaces/ja-mac-removed.o8W4xe0k
+PASS: missing loader rejected

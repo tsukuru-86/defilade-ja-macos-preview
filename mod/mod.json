@@ -1,0 +1,10 @@
+{
+  "id": "defilade_ja_mac",
+  "name": "Japanese localization (macOS preview)",
+  "version": "0.1.0",
+  "author": "mesopie (upstream); macOS adaptation",
+  "description": "Reuses a locally supplied Defilade-ja v1.1.1 translation. Restart after toggling if UI remains stale.",
+  "priority": 100,
+  "depends": [],
+  "entry": "main.gd"
+}
