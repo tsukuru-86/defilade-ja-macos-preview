@@ -2,6 +2,8 @@
 
 **これは試作プレビューです。1台のApple Silicon Macネイティブ版（Steam Early Access）で、DefiladeSEとmesopie/defilade-ja v1.1.1を用いてMODの読み込み、メニューとWikiの日本語表示を確認しました。全機能・全環境の検証は行っていません。** Windows / CrossOverの導入は対象外です。ゲーム本体・既存のMOD・Steam認証・ネットワーク通信には手を加えません。
 
+元の日本語MOD [mesopie/defilade-ja v1.1.1](https://github.com/mesopie/defilade-ja/tree/v1.1.1) の導入方法がmacOSネイティブ版に対応していなかったため、このプレビューを作成しました。元MODの仕組みを参考にし、GDScriptを移植・変更しています。
+
 ## 最初に準備するもの
 
 1. Steam版Defiladeを一度起動して終了。
